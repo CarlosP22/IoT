@@ -22,7 +22,7 @@
             <input type="text" name="numero1" id="numero1" placeholder="Ingrese el primer número" required><br>
             <input type="text" name="numero2" id="numero2" placeholder="Ingrese el segundo número" required><br>
             <label for="operacion">Operación a realizar</label><br>
-            <select name="operacionCalculadora" id="">
+            <select name="operacionCalculadora" id="" required>
                 <option value="suma">Suma</option>
                 <option value="resta">Resta</option>
                 <option value="multiplicacion">Multiplicación</option>
@@ -35,22 +35,31 @@
             <input type="submit" name="botonCalcular" id="botonCalcular" value="Calcular"><br>
         </form>
     </section>
+
     <section>
         <p class="artTitle">Calculo Áreas</p>
-        <form action="php/calculadora.php" method="post">
-            <label for="figura">Seleccione la figura</label><br>
-            <select name="figura" id="">
-                <option value="rectan">Rectángulo</option>
-                <option value="trian">Triángulo</option>
-                <option value="circulo">Círculo</option>
-            </select><br>
+        <form action="php/calculoArea.php" method="post">
+            <label>Área Rectángulo</label><br>
             <input type="text" name="ancho" id="ancho" placeholder="Ancho" required><br>
             <input type="text" name="largo" id="largo" placeholder="Largo" required><br>
-            <input type="submit" name="botonCalcular" id="botonCalcular" value="Calcular"><br>
+            <input type="submit" name="areaRectan" id="areaRectan" value="Calcular"><br>
+        </form>
+        <form action="php/calculoArea.php">
+            <label>Área Triángulo</label><br>
+            <input type="text" name="base" id="base" placeholder="Base" required><br>
+            <input type="text" name="altura" id="altura" placeholder="Altura" required><br>
+            <input type="submit" name="areaTrian" id="areaTrian" value="Calcular"><br>
+        </form>
+        <form action="php/calculoArea.php" method="post">
+            <label>Área Círculo</label><br>
+            <input type="text" name="ancho" id="ancho" placeholder="Ancho" required><br>
+            <input type="text" name="largo" id="largo" placeholder="Largo" required><br>
+            <input type="submit" name="areaCirculo" id="areaCirculo" value="Calcular"><br>
         </form>
     </section>
+    
     <section>
-        <p class="artTitle">Conversor de medidas</p>
+        <p class="artTitle">Conversor de Medidas</p>
         <form action="php/calculadora.php" method="post">
             <input type="text" name="valorMedida" id="valorMedida" placeholder="Valor medida" required><br>
             <label for="medida">Indique la conversión a realizar</label><br>

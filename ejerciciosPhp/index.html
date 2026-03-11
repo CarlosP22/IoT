@@ -13,14 +13,12 @@
 
 </nav>
 <body>
+    <h1>Ejercicios PHP + HTML</h1>
     <section>
-
-    </section>
-    <section>
-        <p class="artTitle">Calculadora</p>
+        <h2 class="artTitle">Calculadora</h2>
         <form action="php/calculadora.php" method="post">
-            <input type="text" name="numero1" id="numero1" placeholder="Ingrese el primer número" required><br>
-            <input type="text" name="numero2" id="numero2" placeholder="Ingrese el segundo número" required><br>
+            <input type="number" step="any" name="numero1" id="numero1" placeholder="Ingrese el primer número" required><br>
+            <input type="number" step="any" name="numero2" id="numero2" placeholder="Ingrese el segundo número" required><br>
             <label for="operacion">Operación a realizar</label><br>
             <select name="operacionCalculadora" id="" required>
                 <option value="suma">Suma</option>
@@ -37,43 +35,100 @@
     </section>
 
     <section>
-        <p class="artTitle">Calculo Áreas</p>
+        <h2 class="artTitle">Calculo Áreas</h2>
         <form action="php/calculoArea.php" method="post">
-            <label>Área Rectángulo</label><br>
-            <input type="text" name="ancho" id="ancho" placeholder="Ancho" required><br>
-            <input type="text" name="largo" id="largo" placeholder="Largo" required><br>
+            <label><p>Área Rectángulo</p></label><br>
+            <input type="number" step="any" name="ancho" id="ancho" placeholder="Ancho" required><br>
+            <input type="number" step="any" name="largo" id="largo" placeholder="Largo" required><br>
             <input type="submit" name="areaRectan" id="areaRectan" value="Calcular"><br>
         </form>
-        <form action="php/calculoArea.php">
-            <label>Área Triángulo</label><br>
-            <input type="text" name="base" id="base" placeholder="Base" required><br>
-            <input type="text" name="altura" id="altura" placeholder="Altura" required><br>
+        <form action="php/calculoArea.php" method="post">
+            <label><p>Área Triángulo</p></label><br>
+            <input type="number" step="any" name="base" id="base" placeholder="Base" required><br>
+            <input type="number" step="any" name="altura" id="altura" placeholder="Altura" required><br>
             <input type="submit" name="areaTrian" id="areaTrian" value="Calcular"><br>
         </form>
         <form action="php/calculoArea.php" method="post">
-            <label>Área Círculo</label><br>
-            <input type="text" name="ancho" id="ancho" placeholder="Ancho" required><br>
-            <input type="text" name="largo" id="largo" placeholder="Largo" required><br>
+            <label><p>Área Círculo</p></label><br>
+            <input type="number" step="any" name="radio" id="radio" placeholder="Radio" required><br>
             <input type="submit" name="areaCirculo" id="areaCirculo" value="Calcular"><br>
         </form>
     </section>
     
     <section>
-        <p class="artTitle">Conversor de Medidas</p>
-        <form action="php/calculadora.php" method="post">
-            <input type="text" name="valorMedida" id="valorMedida" placeholder="Valor medida" required><br>
-            <label for="medida">Indique la conversión a realizar</label><br>
-            <select name="medida" id="medida">
+        <h2 class="artTitle">Conversor de Medidas</h2>
+        <form action="php/medidaConver.php" method="post">
+            <input type="number" step="any" name="valorMedida" id="valorMedida" placeholder="Valor medida" required><br>
+            <label for="medidaConver"><p>Indique la conversión a realizar</p></label><br>
+            <select name="medidaConver" id="medidaConver">
                 <option value="cm">cm -> m</option>
                 <option value="m">m -> km</option>
                 <option value="g">g -> kg</option>
                 <option value="L">L -> ml</option>
             </select><br>
-            <input type="submit" name="botonCalcular" id="botonCalcular" value="Calcular"><br>
+            <input type="submit" name="botonConver" id="botonConver" value="Calcular"><br>
+        </form>
+    </section>
+
+    <section>
+        <h2 class="artTitle">Promedio y Calificación</h2>
+        <p>Ingrese las notas obtenidas (De 0 a 100)</p>
+        <form action="php/promedioCali.php" method="post">
+            <input type="number" step="any" min="0" max="100" name="nota1" id="nota1" placeholder="Nota 1" required><br>
+            <input type="number" step="any" min="0" max="100" name="nota2" id="nota2" placeholder="Nota 2" required><br>
+            <input type="number" step="any" min="0" max="100" name="nota3" id="nota3" placeholder="Nota 3" required><br>
+            <input type="number" step="any" min="0" max="100" name="nota4" id="nota4" placeholder="Nota 4" required><br>
+            <input type="submit" name="botonNotas" id="botonNotas" value="Calcular"><br>
         </form>
     </section>
     <section>
+        <h2 class="artTitle">Cálculo de Descuentos</h2>
+        <form action="php/calculoDescu.php" method="post">
+            <input type="number" step="any" name="valorCompra" id="valorCompra" placeholder="Valor de la compra" required><br>
+            <input type="number" min="0" max="100" name="descuento" id="descuento" placeholder="Descuento" required><br>
+            <input type="submit" name="botonCompra" id="botonCompra" value="Calcular"><br>
+        </form>
+    </section>
+    <section>
+        <h2 class="artTitle">Conversión de Temperatura</h2>
+        <form action="php/converTempe.php" method="post">
+            <input type="number" step="any" name="valorTemp" id="valorTemp" placeholder="Temperatura °C" required><br>
+            <label for="valorTemp">Convertir a:</label>
+            <select name="opcionTemp" id="opcionTemp">
+                <option value="F">Fahrenheit °F</option>
+                <option value="K">Kelvin °K</option>
+            </select><br>
+            <input type="submit" name="botonTemp" id="botonTemp" value="Calcular"><br>
+        </form>
+    </section>
 
+    <section>
+        <h2 class="artTitle">Mayor, Menor y Pormedio</h2>
+        <p>Ingrese las notas obtenidas (De 0 a 100)</p>
+        <form action="php/calculoMayor.php" method="post">
+            <input type="number" step="any" name="num1" id="num1" placeholder="Número 1" required><br>
+            <input type="number" step="any" name="num2" id="num2" placeholder="Número 2" required><br>
+            <input type="number" step="any" name="num3" id="num3" placeholder="Número 3" required><br>
+            <input type="submit" name="botonMayor" id="botonMayor" value="Calcular"><br>
+        </form>
+    </section>
+
+    <section>
+        <h2 class="artTitle">Conversión Moneda</h2>
+        <form action="php/converMoneda.php" method="post">
+            <input type="number" step="any" name="valorCop" id="valorCop" placeholder="Valor en pesos colombianos (COP)" required><br>
+            <input type="submit" name="botonMoneda" id="botonMoneda" value="Calcular"><br>
+        </form>
+    </section>
+
+    <section>
+        <h2 class="artTitle">Interés Simple</h2>
+        <form action="php/calculoInteres.php" method="post">
+            <input type="number" step="any" name="capital" id="capital" placeholder="Capital" required><br>
+            <input type="number" min="0" max="100" name="tasa" id="tasa" placeholder="Tasa (Porcentaje anual)" required><br>
+            <input type="number" name="tiempo" id="tiempo" placeholder="Tiempo (años)" required><br>
+            <input type="submit" name="botonInteres" id="botonInteres" value="Calcular"><br>
+        </form>
     </section>
 </body>
 </html>

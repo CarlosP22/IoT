@@ -7,22 +7,22 @@ if (isset($_POST['areaRectan'])){
     $ancho = $_POST['ancho'];
     $areaRectan = $largo * $ancho;
     $figura = 'Rectángulo';
-    $respuesta = 'El área del rectángulo con largo'. $largo. ' y ancho '. $ancho. ' es igual a: '. $areaRectan; 
+    $respuesta = 'El área del rectángulo con largo '. $largo. ' y ancho '. $ancho. ' es igual a: '. $areaRectan; 
 }
 
-if{
+if (isset($_POST['areaTrian'])){
     $base = $_POST['base'];
     $altura = $_POST['altura'];
     $figura = 'Triángulo';
     $areaTrian = ($base * $altura) / 2;
-    $respuesta = 'El área del triángulo con base'. $base. ' y altura '. $altura. ' es igual a: '. $areaTrian;
+    $respuesta = 'El área del triángulo con base '. $base. ' y altura '. $altura. ' es igual a: '. $areaTrian;
 }
 
-if{
+if (isset($_POST['areaCirculo'])){
     $radio = $_POST['radio'];
-    $figura = 'Rectángulo';
+    $figura = 'Círculo';
     $areaCirculo = pi() * ($radio**2);
-    $respuesta = 'El área del rectángulo con largo'. $largo. ' y ancho '. $ancho. ' es igual a: '. $areaCirculo; 
+    $respuesta = 'El área del círculo con radio '. $radio. ' es igual a: '. $areaCirculo; 
 }
 
 ?>
@@ -40,11 +40,11 @@ if{
     <title>Ejercicios</title>
 </head>
 <nav>
-
+    <a href="../index.html">Volver</a>
 </nav>
 <body>
     <section>
-        <p class="artTitle">Respuesta Calculadora Área <?php $figura?></p>
+        <p class="artTitle">Respuesta Calculadora Área <?php echo $figura?></p>
         <p><?php echo $respuesta ?></p>
         <br>
     </section>

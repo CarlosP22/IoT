@@ -64,12 +64,9 @@
     <title>Ejercicios</title>
 </head>
 <nav>
-
+    <a href="../index.html">Volver</a>
 </nav>
 <body>
-    <section>
-
-    </section>
     <section>
         <p class="artTitle">Respuesta Calculadora</p>
         <p>El primer número ingresado es: <?php echo $numero1 ?></p><br>
